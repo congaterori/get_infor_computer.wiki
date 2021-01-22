@@ -6,7 +6,7 @@
 ![](https://i.imgur.com/nwKxFt6.png)
 ## 3. click on Manage settings
 ![](https://i.imgur.com/qFEIFYE.png)
-## 4. 
+## 4. turn off it
 ![](https://i.imgur.com/I6bztz2.jpg)
 ## open folder and open hack.exe or hack.bat
 enjoy :)
